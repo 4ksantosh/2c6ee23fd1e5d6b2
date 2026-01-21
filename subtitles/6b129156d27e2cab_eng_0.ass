@@ -1,0 +1,205 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.60,0:00:07.60,Default,,0,0,0,,Huh...
+Dialogue: 0,0:00:12.01,0:00:14.09,Default,,0,0,0,,[zap]
+Dialogue: 0,0:00:14.18,0:00:16.01,Default,,0,0,0,,[gurgle]
+Dialogue: 0,0:00:16.81,0:00:17.81,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:20.10,0:00:21.89,Default,,0,0,0,,[Scraplets gurgling]
+Dialogue: 0,0:00:21.97,0:00:23.93,Default,,0,0,0,,Wait...
+Dialogue: 0,0:00:25.35,0:00:26.85,Default,,0,0,0,,[Wheeljack] Shockwave!
+Dialogue: 0,0:00:26.93,0:00:28.81,Default,,0,0,0,,Shoulda known we'd have the\Nsame idea
+Dialogue: 0,0:00:28.89,0:00:31.68,Default,,0,0,0,,-for tracking down Starscream.\N-Wheeljack.
+Dialogue: 0,0:00:31.76,0:00:34.64,Default,,0,0,0,,Attaching a tracker was\Nthe most logical approach.
+Dialogue: 0,0:00:34.72,0:00:36.18,Default,,0,0,0,,However, it has proven...
+Dialogue: 0,0:00:36.26,0:00:38.76,Default,,0,0,0,,-[Scraplet gurgles]\N-[Shockwave] ...ineffective.
+Dialogue: 0,0:00:38.85,0:00:41.77,Default,,0,0,0,,-Not to mention disgusting.\N-Irrelevant.
+Dialogue: 0,0:00:41.85,0:00:44.60,Default,,0,0,0,,To optimize the chances\Nof locating Starscream,
+Dialogue: 0,0:00:44.68,0:00:46.51,Default,,0,0,0,,we will combine our resources.
+Dialogue: 0,0:00:46.60,0:00:49.48,Default,,0,0,0,,Yeah, that'd be fun, but you\Nknow that's never gonna--
+Dialogue: 0,0:00:49.56,0:00:51.35,Default,,0,0,0,,-[zap]\N-[mumbled garble]
+Dialogue: 0,0:00:52.89,0:00:54.56,Default,,0,0,0,,Hurrr...
+Dialogue: 0,0:00:54.64,0:00:57.35,Default,,0,0,0,,It was not a request.
+Dialogue: 0,0:00:57.43,0:00:59.39,Default,,0,0,0,,♪♪
+Dialogue: 0,0:01:15.14,0:01:17.14,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:20.85,0:01:22.73,Default,,0,0,0,,[Wheeljack] Ughh...
+Dialogue: 0,0:01:26.68,0:01:29.06,Default,,0,0,0,,Gah... Shockwave.
+Dialogue: 0,0:01:29.14,0:01:31.18,Default,,0,0,0,,What the scrud...?\NWhoa...
+Dialogue: 0,0:01:32.93,0:01:34.64,Default,,0,0,0,,[Wheeljack] Oh-hoo-hoo!
+Dialogue: 0,0:01:34.72,0:01:37.80,Default,,0,0,0,,You will provide me with\Nsupplemental scientific input
+Dialogue: 0,0:01:37.89,0:01:39.60,Default,,0,0,0,,on locating Starscream.
+Dialogue: 0,0:01:39.68,0:01:42.10,Default,,0,0,0,,By the Forge! You didn't?
+Dialogue: 0,0:01:42.97,0:01:44.85,Default,,0,0,0,,Oh-hoo-hoo!
+Dialogue: 0,0:01:45.60,0:01:47.52,Default,,0,0,0,,Ha-ha! You did!
+Dialogue: 0,0:01:47.60,0:01:50.43,Default,,0,0,0,,You got a gravity modulator\Nworking!
+Dialogue: 0,0:01:50.51,0:01:53.05,Default,,0,0,0,,No. Do not touch.
+Dialogue: 0,0:01:53.14,0:01:55.68,Default,,0,0,0,,Hoo-hoo! You evil genius!
+Dialogue: 0,0:01:55.76,0:01:58.14,Default,,0,0,0,,Using a force field\Nfor a heat sink.
+Dialogue: 0,0:01:58.22,0:01:59.85,Default,,0,0,0,,Fantastic! Oh--
+Dialogue: 0,0:01:59.93,0:02:02.72,Default,,0,0,0,,I could fix this leaky Energon\Nfiltration unit for you!
+Dialogue: 0,0:02:03.22,0:02:05.05,Default,,0,0,0,,Oh-ho-ho!
+Dialogue: 0,0:02:05.14,0:02:07.47,Default,,0,0,0,,You have one of\Nmy Mega Magnetizers!
+Dialogue: 0,0:02:07.56,0:02:09.64,Default,,0,0,0,,That is not a Mega Magnetizer.
+Dialogue: 0,0:02:09.72,0:02:12.43,Default,,0,0,0,,That is my Magnetic Mangler.
+Dialogue: 0,0:02:12.51,0:02:15.93,Default,,0,0,0,,Ho! I love what you did\Nwith the Energon coupling here.
+Dialogue: 0,0:02:16.01,0:02:19.05,Default,,0,0,0,,Yes. It took me hundreds\Nof cycles to perfect.
+Dialogue: 0,0:02:19.14,0:02:21.06,Default,,0,0,0,,Megatron never saw\Nthe value in it.
+Dialogue: 0,0:02:21.14,0:02:24.64,Default,,0,0,0,,But it clearly has immense\Ndestructive capabilities.
+Dialogue: 0,0:02:24.72,0:02:28.76,Default,,0,0,0,,Yeah! And it makes picking up\Ntools soooo much easier!
+Dialogue: 0,0:02:30.47,0:02:32.55,Default,,0,0,0,,Ha-ha!
+Dialogue: 0,0:02:32.64,0:02:34.97,Default,,0,0,0,,Well, it has been great\Ncatching up!
+Dialogue: 0,0:02:35.06,0:02:37.31,Default,,0,0,0,,But I really gotta go.
+Dialogue: 0,0:02:37.39,0:02:39.93,Default,,0,0,0,,You will assist me\Nin finding Starscream.
+Dialogue: 0,0:02:40.01,0:02:42.14,Default,,0,0,0,,I won't be doing that.
+Dialogue: 0,0:02:42.22,0:02:45.35,Default,,0,0,0,,Then Bumblebee will become\Nmy next test subject.
+Dialogue: 0,0:02:45.43,0:02:46.43,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:02:48.72,0:02:51.51,Default,,0,0,0,,I know what happens\Nto your test subjects.
+Dialogue: 0,0:02:51.60,0:02:54.52,Default,,0,0,0,,{\i1}Shockwave, you are{\i0}\N{\i1}needed on the Bridge.{\i0}
+Dialogue: 0,0:02:54.60,0:02:57.85,Default,,0,0,0,,{\i1}Now!{\i0}
+Dialogue: 0,0:02:57.93,0:03:01.47,Default,,0,0,0,,Get to work scanning the\Ncreatures' neural circuits.
+Dialogue: 0,0:03:01.56,0:03:04.64,Default,,0,0,0,,My hand remains\Nto ensure your compliance.
+Dialogue: 0,0:03:05.43,0:03:06.43,Default,,0,0,0,,Oh.
+Dialogue: 0,0:03:07.01,0:03:08.76,Default,,0,0,0,,Shockwave!
+Dialogue: 0,0:03:08.85,0:03:11.64,Default,,0,0,0,,How am I supposed\Nto destroy Starscream
+Dialogue: 0,0:03:11.72,0:03:14.22,Default,,0,0,0,,when the main cannons\Nare offline?
+Dialogue: 0,0:03:14.31,0:03:15.77,Default,,0,0,0,,Lord Megatron.
+Dialogue: 0,0:03:15.85,0:03:19.23,Default,,0,0,0,,Starscream's attack damaged\Nthe ship's Energon ionizer,
+Dialogue: 0,0:03:19.31,0:03:21.85,Default,,0,0,0,,-necessitating a thorough--\N-Excuses!
+Dialogue: 0,0:03:21.93,0:03:25.22,Default,,0,0,0,,Fix my ship,\Nor we will see if Soundwave
+Dialogue: 0,0:03:25.31,0:03:28.89,Default,,0,0,0,,is better suited\Nto your responsibilities.
+Dialogue: 0,0:03:28.97,0:03:30.89,Default,,0,0,0,,Now go!
+Dialogue: 0,0:03:30.97,0:03:32.80,Default,,0,0,0,,[Soundwave plays sad music]
+Dialogue: 0,0:03:35.60,0:03:37.39,Default,,0,0,0,,-[chuckles]\N-And you!
+Dialogue: 0,0:03:37.47,0:03:41.47,Default,,0,0,0,,Have you found a weakness in\NStarscream's monstrosities yet?
+Dialogue: 0,0:03:41.56,0:03:43.77,Default,,0,0,0,,Bludgeon is working on it\Nright now.
+Dialogue: 0,0:03:51.10,0:03:53.60,Default,,0,0,0,,[Scraplets snarling]
+Dialogue: 0,0:03:53.68,0:03:55.64,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:03:59.72,0:04:01.39,Default,,0,0,0,,[swoosh, clang]
+Dialogue: 0,0:04:02.76,0:04:05.14,Default,,0,0,0,,-[weapon clanging]\N-[scraplets snarling]
+Dialogue: 0,0:04:05.22,0:04:07.26,Default,,0,0,0,,Grrrr....
+Dialogue: 0,0:04:08.76,0:04:10.64,Default,,0,0,0,,Ahem... Fuzer.
+Dialogue: 0,0:04:12.35,0:04:14.27,Default,,0,0,0,,Come on, come on!
+Dialogue: 0,0:04:17.68,0:04:21.31,Default,,0,0,0,,So... how long have you been an\Nautonomous four-digit actuator?
+Dialogue: 0,0:04:21.39,0:04:23.22,Default,,0,0,0,,Energon clamp.
+Dialogue: 0,0:04:25.14,0:04:27.43,Default,,0,0,0,,Ha, I bet you get more done\Nwith one hand
+Dialogue: 0,0:04:27.51,0:04:29.89,Default,,0,0,0,,than most bots do with two, huh?\N[chuckles]
+Dialogue: 0,0:04:30.47,0:04:32.93,Default,,0,0,0,,Blaster.
+Dialogue: 0,0:04:33.01,0:04:35.47,Default,,0,0,0,,Huh, wow!\NDidn't think that would work.
+Dialogue: 0,0:04:35.56,0:04:37.52,Default,,0,0,0,,Ah-ha!
+Dialogue: 0,0:04:40.10,0:04:41.93,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:04:45.89,0:04:47.52,Default,,0,0,0,,Uh... whoa... whoa...whoa--
+Dialogue: 0,0:04:47.60,0:04:49.81,Default,,0,0,0,,Whoa!\NGah!
+Dialogue: 0,0:04:49.89,0:04:51.77,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:04:51.85,0:04:54.18,Default,,0,0,0,,Agh! Whoa!
+Dialogue: 0,0:04:54.26,0:04:55.72,Default,,0,0,0,,-[smash]\N-Whoa... whoa...
+Dialogue: 0,0:04:55.81,0:04:57.73,Default,,0,0,0,,-Whoa!\N-[bang]
+Dialogue: 0,0:04:57.81,0:04:59.73,Default,,0,0,0,,[thud]
+Dialogue: 0,0:05:00.76,0:05:02.93,Default,,0,0,0,,-[zap]\N-Gotcha!
+Dialogue: 0,0:05:06.39,0:05:09.06,Default,,0,0,0,,Now you're going to test\Nmy drone controller.
+Dialogue: 0,0:05:09.14,0:05:11.14,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:05:12.68,0:05:14.56,Default,,0,0,0,,Good.
+Dialogue: 0,0:05:15.89,0:05:18.27,Default,,0,0,0,,Now cut my stasis cuffs off.
+Dialogue: 0,0:05:23.10,0:05:24.68,Default,,0,0,0,,[chuckle]
+Dialogue: 0,0:05:25.64,0:05:26.47,Default,,0,0,0,,Bee!
+Dialogue: 0,0:05:26.56,0:05:28.56,Default,,0,0,0,,You okay?
+Dialogue: 0,0:05:28.64,0:05:30.72,Default,,0,0,0,,What the--?
+Dialogue: 0,0:05:34.39,0:05:36.77,Default,,0,0,0,,Ha! A hard-light hologram.
+Dialogue: 0,0:05:40.56,0:05:42.73,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:05:45.10,0:05:47.18,Default,,0,0,0,,[weapon swooshes]
+Dialogue: 0,0:05:47.26,0:05:49.09,Default,,0,0,0,,[weapon scrapes]
+Dialogue: 0,0:05:50.26,0:05:52.05,Default,,0,0,0,,Now it's your turn.
+Dialogue: 0,0:05:52.14,0:05:53.93,Default,,0,0,0,,Raaaaaaaaggghh!
+Dialogue: 0,0:05:56.93,0:05:58.76,Default,,0,0,0,,Want me to fix that for ya?
+Dialogue: 0,0:05:58.85,0:06:00.73,Default,,0,0,0,,Unnecessary.
+Dialogue: 0,0:06:00.81,0:06:04.19,Default,,0,0,0,,It is difficult being the only\Ngenius-level Decepticon.
+Dialogue: 0,0:06:04.26,0:06:06.14,Default,,0,0,0,,I totally agree.
+Dialogue: 0,0:06:06.22,0:06:08.22,Default,,0,0,0,,You and I share\Nthe same problem.
+Dialogue: 0,0:06:08.31,0:06:10.64,Default,,0,0,0,,We do not have\Nthe most astute leaders.
+Dialogue: 0,0:06:10.72,0:06:13.39,Default,,0,0,0,,Want me to fix that for ya?
+Dialogue: 0,0:06:13.47,0:06:15.85,Default,,0,0,0,,If Megatron's ratio\Nof leadership acumen
+Dialogue: 0,0:06:15.93,0:06:18.68,Default,,0,0,0,,versus tactical failure\Nfalls any lower,
+Dialogue: 0,0:06:18.76,0:06:20.76,Default,,0,0,0,,I will be forced to...
+Dialogue: 0,0:06:22.35,0:06:24.10,Default,,0,0,0,,...supplant him.
+Dialogue: 0,0:06:24.18,0:06:26.68,Default,,0,0,0,,I totally agree.
+Dialogue: 0,0:06:26.76,0:06:29.01,Default,,0,0,0,,Want me to fix that--
+Dialogue: 0,0:06:30.56,0:06:32.60,Default,,0,0,0,,[climactic music plays]
+Dialogue: 0,0:06:38.60,0:06:40.89,Default,,0,0,0,,Just once I'd like\Nto take an oil bath
+Dialogue: 0,0:06:40.97,0:06:42.80,Default,,0,0,0,,that wasn't recycled.
+Dialogue: 0,0:06:42.89,0:06:44.81,Default,,0,0,0,,Not gonna happen.
+Dialogue: 0,0:06:48.22,0:06:50.10,Default,,0,0,0,,Whoa...
+Dialogue: 0,0:06:51.56,0:06:52.56,Default,,0,0,0,,Ah...!
+Dialogue: 0,0:06:54.68,0:06:55.68,Default,,0,0,0,,Agh!
+Dialogue: 0,0:06:58.18,0:06:59.18,Default,,0,0,0,,Scrap!
+Dialogue: 0,0:07:02.85,0:07:05.64,Default,,0,0,0,,Okay, Lefty! Close the door!
+Dialogue: 0,0:07:09.26,0:07:12.05,Default,,0,0,0,,Whew... Lefty!\NTime for you to party!
+Dialogue: 0,0:07:12.14,0:07:14.02,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:07:14.10,0:07:16.23,Default,,0,0,0,,Rrraaaggghhh!
+Dialogue: 0,0:07:16.31,0:07:18.35,Default,,0,0,0,,[swords clashing]
+Dialogue: 0,0:07:19.14,0:07:21.18,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:07:23.18,0:07:24.93,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:07:26.93,0:07:28.64,Default,,0,0,0,,What's the matter, Bludgeon?
+Dialogue: 0,0:07:28.72,0:07:31.18,Default,,0,0,0,,Not used to fighting\Nface to face?
+Dialogue: 0,0:07:32.85,0:07:35.35,Default,,0,0,0,,Would you rather stab me\Nin the back?
+Dialogue: 0,0:07:35.43,0:07:37.39,Default,,0,0,0,,[weapons clashing]
+Dialogue: 0,0:07:37.47,0:07:40.30,Default,,0,0,0,,Ugh! Gah!
+Dialogue: 0,0:07:40.39,0:07:42.68,Default,,0,0,0,,Why won't you talk?
+Dialogue: 0,0:07:42.76,0:07:45.14,Default,,0,0,0,,Ugh... Rrrraaaggghh!
+Dialogue: 0,0:07:52.06,0:07:53.81,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:07:55.35,0:07:57.43,Default,,0,0,0,,Ha-ha! Love this thing!
+Dialogue: 0,0:08:01.93,0:08:04.10,Default,,0,0,0,,You have outlasted\Nyour usefulness.
+Dialogue: 0,0:08:04.18,0:08:06.81,Default,,0,0,0,,That's why I'm leaving.\NBut I should warn you,
+Dialogue: 0,0:08:06.89,0:08:09.64,Default,,0,0,0,,things here are getting\Na little out of hand. Ha!
+Dialogue: 0,0:08:09.72,0:08:11.85,Default,,0,0,0,,Farewell, Wheeljack.
+Dialogue: 0,0:08:11.93,0:08:15.43,Default,,0,0,0,,{\i1}Shockwave!{\i0}\N{\i1}Get up here immediately!{\i0}
+Dialogue: 0,0:08:15.51,0:08:17.47,Default,,0,0,0,,[muffled grunts]
+Dialogue: 0,0:08:18.97,0:08:21.10,Default,,0,0,0,,{\i1}-Aghhh!{\i0}\N-[chuckle]
+Dialogue: 0,0:08:21.18,0:08:23.56,Default,,0,0,0,,Seems like you should lend\Nyour boss a hand.
+Dialogue: 0,0:08:23.64,0:08:26.43,Default,,0,0,0,,Another one, anyway. Hahaha!
+Dialogue: 0,0:08:27.31,0:08:29.48,Default,,0,0,0,,Until next time.
+Dialogue: 0,0:08:35.14,0:08:37.27,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:08:37.35,0:08:39.23,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:08:41.35,0:08:43.06,Default,,0,0,0,,Millions of cycles...
+Dialogue: 0,0:08:43.14,0:08:46.47,Default,,0,0,0,,Decepticons have shown us\Nnothing but cruelty.
+Dialogue: 0,0:08:47.43,0:08:49.22,Default,,0,0,0,,Gah! After all this time,
+Dialogue: 0,0:08:49.31,0:08:51.77,Default,,0,0,0,,one of you finally changed\Nfor the better.
+Dialogue: 0,0:08:51.85,0:08:53.64,Default,,0,0,0,,[weapons clanging]
+Dialogue: 0,0:08:53.72,0:08:55.55,Default,,0,0,0,,Rrrraaaaahhhh!
+Dialogue: 0,0:08:57.35,0:08:59.52,Default,,0,0,0,,Slipstream was the only one
+Dialogue: 0,0:08:59.60,0:09:01.89,Default,,0,0,0,,truly looking beyond\Nour differences.
+Dialogue: 0,0:09:01.97,0:09:04.43,Default,,0,0,0,,And you... {\i1}You{\i0}...
+Dialogue: 0,0:09:05.64,0:09:08.06,Default,,0,0,0,,Rrraaaggghhh!
+Dialogue: 0,0:09:08.14,0:09:10.72,Default,,0,0,0,,This is for Slipstream.
+Dialogue: 0,0:09:13.18,0:09:15.10,Default,,0,0,0,,Agh! Ugh...!
+Dialogue: 0,0:09:18.35,0:09:20.10,Default,,0,0,0,,-[smash]\N-Agh!
+Dialogue: 0,0:09:20.18,0:09:22.01,Default,,0,0,0,,Grrr... Huh?
+Dialogue: 0,0:09:23.97,0:09:27.26,Default,,0,0,0,,Shockwave is really\Ngonna get it for this.
+Dialogue: 0,0:09:27.35,0:09:30.14,Default,,0,0,0,,-[clown music plays]\N-[smash]
+Dialogue: 0,0:09:38.35,0:09:40.77,Default,,0,0,0,,-Ingenious.\N-[Megatron] Shockwave!
+Dialogue: 0,0:09:40.85,0:09:42.98,Default,,0,0,0,,What is the meaning of this?
+Dialogue: 0,0:09:43.06,0:09:45.35,Default,,0,0,0,,My lord, I have discovered\Nthe solution
+Dialogue: 0,0:09:45.43,0:09:48.18,Default,,0,0,0,,to controlling\NStarscream's creatures.
+Dialogue: 0,0:09:48.26,0:09:50.30,Default,,0,0,0,,Aaagggghhh!
+Dialogue: 0,0:09:52.64,0:09:54.52,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:09:56.26,0:09:58.34,Default,,0,0,0,,Agh...!
+Dialogue: 0,0:09:58.43,0:10:00.22,Default,,0,0,0,,[pained groans]
+Dialogue: 0,0:10:02.31,0:10:03.48,Default,,0,0,0,,[Wheeljack] Hey big bot.
+Dialogue: 0,0:10:05.51,0:10:07.34,Default,,0,0,0,,[distorted warbling]
+Dialogue: 0,0:10:09.22,0:10:11.14,Default,,0,0,0,,Hold this for me, would ya?
+Dialogue: 0,0:10:11.85,0:10:14.52,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:10:14.60,0:10:17.89,Default,,0,0,0,,Weightlessness is good\Nfor the joints. Bye now!
+Dialogue: 0,0:10:20.18,0:10:22.26,Default,,0,0,0,,-Thanks, Wheeljack.\N-[chuckles]
+Dialogue: 0,0:10:22.35,0:10:24.52,Default,,0,0,0,,Sometimes anti-gravity\Nmodulators
+Dialogue: 0,0:10:24.60,0:10:27.27,Default,,0,0,0,,and magnetic rays are mightier\Nthan the sword!
+Dialogue: 0,0:10:27.35,0:10:29.18,Default,,0,0,0,,[Windblade chuckles]
+Dialogue: 0,0:10:31.43,0:10:38.43,Default,,0,0,0,,♪♪
+Dialogue: 0,0:10:38.64,0:10:40.64,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
